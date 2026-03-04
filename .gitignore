@@ -1,0 +1,20 @@
+# Java build outputs
+out/
+target/
+bin/
+*.class
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+
+# Runtime artifacts
+chat.txt
+sources.txt
+lib/*.jar
